@@ -42,6 +42,8 @@ separates natural-language reasoning from authoritative programs and data:
 See [docs/mcp-primer.md](docs/mcp-primer.md) for the protocol path and
 [docs/architecture.md](docs/architecture.md) for the component architecture.
 [PLAN.md](PLAN.md) records the Python and API-granularity decisions.
+[docs/code-mode.md](docs/code-mode.md) is a research note on Cloudflare's
+Code Mode, an alternative way for models to use MCP tools.
 
 ## Development setup
 
